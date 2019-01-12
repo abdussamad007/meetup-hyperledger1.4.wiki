@@ -17,7 +17,17 @@ Explore - GRPC Protocol and it's implementation in Blockchain Hyperledger Fabric
 Different Gossip protocol.
 Apache Kafka fitting in Hyperledger Fabric network.
 
-Some question arised: How Hyperledger Fabric 
+Some question arised: How a Hyperledger Fabric product will be used by different collaborated company and in their own network?
+
+Ans- They have their own CA for autorisation.
+Common Consortium.
+By Enterprise Integration Patters like Kafka messaging.
+
+Also - Hyperledger has a one flavour R3 Corda, 
+
+Collaboration betwen Hyperledger and Ethereum.
+
+
 
 
 
